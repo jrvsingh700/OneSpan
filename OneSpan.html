@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>OneSpan Security Pyramid</title>
+<style>
+    body { font-family: Arial, sans-serif; background-color: #f8f9fa; display: flex; justify-content: center; align-items: flex-start; padding-top: 20px; }
+    .pyramid { display: flex; flex-direction: column; align-items: center; max-width: 700px; }
+    .layer { padding: 15px; margin: 10px 0; color: #fff; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.15); text-align: justify; margin-left: auto; margin-right: auto; }
+    .layer h3 { margin: 0 0 5px 0; font-size: 16px; text-align: center; }
+    .layer ul { margin: 0; padding-left: 20px; font-size: 14px; text-align: justify; }
+    .layer0 { background-color: #d35400; width: 95%; min-width: 480px; border-radius: 10px; }
+    .layer1 { background-color: #8e44ad; width: 90%; min-width: 450px; }
+    .layer2 { background-color: #2980b9; width: 80%; min-width: 400px; }
+    .layer3 { background-color: #27ae60; width: 70%; min-width: 350px; }
+    .layer4 { background-color: #16a085; width: 60%; min-width: 300px; }
+    .layer5 { background-color: #34495e; width: 50%; min-width: 250px; }
+    .layer6 { background-color: #2c3e50; width: 40%; min-width: 200px; }
+    @media (max-width: 700px) {
+        .layer0, .layer1, .layer2, .layer3, .layer4, .layer5, .layer6 { width: 90%; min-width: unset; }
+    }
+</style>
+</head>
+<body>
+<div class="pyramid">
+
+<div class="layer layer6">
+<h3>Layer 6 – ThreatFabric Intelligence + Fraud Suite</h3>
+<ul>
+<li><b>Malware Detection:</b> Monitors for malware, spyware, RATs, keyloggers, and automated account takeovers;</li>
+<li><b>Real-Time Fraud Detection:</b> Identifies bots, social engineering attempts, and app-related scams;</li>
+<li><b>Behavioral Risk Engine:</b> Analyzes anomalies and unusual behaviors for risk scoring;</li>
+<li><b>Device Risk Scoring:</b> Evaluates device reputation across channels;</li>
+<li><b>Actionable Threat Insights:</b> Provides intelligence on IoCs, TTPs, campaigns, and RFI;</li>
+</ul>
+</div>
+
+<div class="layer layer5">
+<h3>Layer 5 – Strong User Authentication (FIDO-Based)</h3>
+<ul>
+<li><b>FIDO-Certified Authentication:</b> Uses device-bound public keys for phishing-resistant login;</li>
+<li><b>No Passwords / OTPs:</b> Eliminates weak authentication factors;</li>
+<li><b>Device-Bound Private Keys:</b> Keys never leave the user device, preventing server-side compromise;</li>
+<li><b>Strong Protection Against Phishing:</b> Ensures only the legitimate app/domain can complete authentication;</li>
+<li><b>Secure Biometric Support:</b> Uses on-device biometrics without sending data externally;</li>
+<li><b>Fast & Frictionless Login:</b> Tap, face scan, or fingerprint instead of typing credentials;</li>
+<li><b>Multi-Channel Support:</b> Consistent authentication across mobile and web channels;</li>
+<li><b>Global Compliance Standards:</b> Meets PSD2 SCA, NIST phishing-resistant MFA, and modern authentication mandates;</li>
+</ul>
+</div>
+
+<div class="layer layer4">
+<h3>Layer 4 – Nok Nok Authentication Platform</h3>
+<ul>
+<li><b>Risk-Based Authentication:</b> Evaluates user and device risk to decide authentication requirements;</li>
+<li><b>FIDO Server Capabilities:</b> Provides secure and scalable authentication services;</li>
+<li><b>Step-Up Authentication:</b> Enforces additional verification when risk thresholds are exceeded;</li>
+<li><b>Adaptive Policies:</b> Applies context-aware authentication rules for secure access;</li>
+<li><b>Push + Biometrics Login Support:</b> Enables convenient and secure user access;</li>
+</ul>
+</div>
+
+<div class="layer layer3">
+<h3>Layer 3 – Fake Location Detection Engine (Android-Only)</h3>
+<ul>
+<li><b>Mock Location Flag Detection:</b> Checks if mock location mode is enabled;</li>
+<li><b>Mock Location App Identification:</b> Detects apps providing falsified GPS coordinates;</li>
+<li><b>Injected / Faked GPS Data Detection:</b> Identifies artificially injected or modified location data;</li>
+<li><b>In-App Alerts:</b> Notifies the app instantly upon detection of fake location attempts;</li>
+</ul>
+</div>
+
+<div class="layer layer2">
+<h3>Layer 2 – Network Security SDK (OneSpan)</h3>
+<ul>
+<li><b>Insecure Network Detection:</b> Flags unencrypted or unsafe Wi-Fi connections;</li>
+<li><b>VPN / Proxy Detection:</b> Identifies anonymization or geo-bypass attempts;</li>
+<li><b>Network Status & Change Alerts:</b> Notifies the app of network changes for adaptive response;</li>
+</ul>
+</div>
+
+<div class="layer layer1">
+<h3>Layer 1 – Malware Detection SDK (OneSpan)</h3>
+<ul>
+<li><b>Malware & RAT Detection:</b> Scans installed apps for malware or remote access tools;</li>
+<li><b>Sideload / Unauthorized App Detection:</b> Detects sideloaded or non-store applications;</li>
+<li><b>Platform-Wide Compatibility:</b> Operates on Android (min API 24) and iOS;</li>
+</ul>
+</div>
+
+<div class="layer layer0">
+<h3>Base Layer – Build38 Mobile App Protection (OneSpan)</h3>
+<ul>
+<li><b>App Attestation:</b> Verifies app integrity at runtime to ensure only trusted instances interact with backend systems;</li>
+<li><b>Dynamic SSL Pinning:</b> Protects against man-in-the-middle (MITM) attacks with the ability to update trust configurations without app redeployment;</li>
+<li><b>API Abuse & Scraping Protection:</b> Prevents unauthorized API access, automated scraping, and misuse of backend services;</li>
+<li><b>Runtime Threat Detection:</b> Detects tampering, reverse engineering, debugging, hooking, and instrumentation frameworks;</li>
+<li><b>Replay Attack Protection:</b> Identifies and blocks replayed requests to prevent transaction manipulation;</li>
+<li><b>Side-Channel Attack Protection:</b> Mitigates risks from indirect data leakage during app execution;</li>
+<li><b>Runtime Data Protection:</b> Prevents extraction of sensitive data from memory and runtime environments;</li>
+<li><b>Cryptographic Key Isolation:</b> Secures keys at the application level to limit exposure and contain attacks;</li>
+<li><b>Backend-Driven Response (REST APIs):</b> Enables real-time actions such as app lock, session restriction, or data wipe based on threat signals;</li>
+<li><b>Adaptive Security Policies:</b> Supports dynamic, risk-based enforcement based on runtime and behavioral signals;</li>
+</ul>
+</div>
+
+</div>
+</body>
+</html>
